@@ -907,3 +907,36 @@ body {
     border-radius: 8px !important;
   }
 }
+/* ==========================================================
+   ضغط بنر البداية (Hero) على الموبايل فقط لإظهار المنتجات فوراً
+   ========================================================== */
+@media (max-width: 768px) {
+  .hero, .hero-section, .hero-banner, section:first-of-type {
+    padding: 12px 14px !important;
+    margin: 8px 10px !important;
+    border-radius: 14px !important;
+    min-height: auto !important;
+  }
+
+  .hero h1, .hero h2, .hero-section h1, .hero-section h2, section:first-of-type h1, section:first-of-type h2 {
+    font-size: 15px !important;
+    line-height: 1.35 !important;
+    margin: 4px 0 !important;
+  }
+
+  .hero p, .hero-section p, section:first-of-type p {
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+    margin: 2px 0 0 !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+  }
+
+  .hero span, .hero .badge, section:first-of-type span {
+    font-size: 10px !important;
+    padding: 2px 8px !important;
+    margin-bottom: 4px !important;
+  }
+}
