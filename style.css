@@ -772,45 +772,99 @@ body {
   }
 }
 /* ==========================================================
-   تظبيط كارت الموبايل (إبراز الصورة وتصغير قلب المفضلة .fav-icon)
+   تصميم الموبايل الاحترافي (هيدر ملموم + 4 منتجات في الشاشة 2×2)
    ========================================================== */
 @media (max-width: 768px) {
+  /* 1. ضغط الهيدر ليصبح أنيقاً وموفراً للمساحة */
+  .glass-header {
+    padding: 8px 12px !important;
+  }
+
+  .header-top, .nav-container, .glass-header > div {
+    gap: 8px !important;
+  }
+
+  .logo-box, .brand-logo {
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 16px !important;
+  }
+
+  .brand-title, .glass-header h1 {
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+  }
+
+  .brand-subtitle, .glass-header p {
+    font-size: 10px !important;
+  }
+
+  .search-box input, #searchInput {
+    padding: 7px 12px !important;
+    font-size: 12px !important;
+    height: 34px !important;
+  }
+
+  /* 2. تصغير شريط الأقسام ليأخذ مساحة رشيقة */
+  .categories, .cat-list {
+    padding: 6px 10px !important;
+    gap: 6px !important;
+  }
+
+  .cat-btn {
+    padding: 5px 12px !important;
+    font-size: 11px !important;
+  }
+
+  /* 3. شبكة المنتجات (4 منتجات واضحة في شاشة الموبايل 2×2) */
   .products-grid {
     display: grid !important;
     grid-template-columns: repeat(2, 1fr) !important;
-    gap: 10px !important;
-    padding: 10px !important;
+    gap: 8px !important;
+    padding: 8px !important;
   }
 
   .card {
     padding: 6px !important;
     position: relative !important;
-    border-radius: 14px !important;
+    border-radius: 12px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
   }
 
-  /* 1. تصغير زرار المفضلة (.fav-icon) ومنعه من التمدد */
+  /* أيقونة المفضلة صغيرة في الزاوية */
   .card .fav-icon {
-    width: 30px !important;
-    height: 30px !important;
-    min-width: 30px !important;
+    width: 26px !important;
+    height: 26px !important;
+    min-width: 26px !important;
     padding: 0 !important;
     border-radius: 50% !important;
-    font-size: 14px !important;
+    font-size: 12px !important;
     position: absolute !important;
-    top: 8px !important;
-    left: 8px !important;
+    top: 6px !important;
+    left: 6px !important;
     right: auto !important;
     z-index: 5 !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
     background: rgba(255, 255, 255, 0.92) !important;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12) !important;
   }
 
-  /* 2. تكبير صورة المنتج وملىء إطار .card-img بالكامل */
+  /* شارة التمييز صغيرة */
+  .card .tag {
+    font-size: 9px !important;
+    padding: 2px 6px !important;
+    top: 6px !important;
+    right: 6px !important;
+    z-index: 5 !important;
+  }
+
+  /* ارتفاع مثالي للصورة يظهر 4 منتجات في الشاشة بوضوح */
   .card .card-img {
-    height: 165px !important;
+    height: 125px !important;
     width: 100% !important;
     padding: 0 !important;
     display: flex !important;
@@ -826,25 +880,16 @@ body {
     padding: 2px !important;
   }
 
-  /* 3. تصغير شارة التمييز (.tag) في الزاوية التانية */
-  .card .tag {
-    font-size: 10px !important;
-    padding: 3px 7px !important;
-    top: 8px !important;
-    right: 8px !important;
-    z-index: 5 !important;
-  }
-
-  /* 4. تنسيق العنوان وزرار التفاصيل والطلب */
+  /* عنوان المنتج وزرار الطلب ملمومين */
   .card-info {
-    padding: 6px 2px 2px !important;
+    padding: 4px 2px 0 !important;
   }
 
   .card-info h3 {
-    font-size: 13px !important;
-    line-height: 1.35 !important;
-    margin: 4px 0 8px !important;
-    height: 36px !important;
+    font-size: 11.5px !important;
+    line-height: 1.3 !important;
+    margin: 2px 0 6px !important;
+    height: 30px !important;
     overflow: hidden !important;
     display: -webkit-box !important;
     -webkit-line-clamp: 2 !important;
@@ -857,8 +902,8 @@ body {
 
   .card-info button {
     width: 100% !important;
-    font-size: 12px !important;
-    padding: 8px 6px !important;
-    border-radius: 10px !important;
+    font-size: 11px !important;
+    padding: 6px 4px !important;
+    border-radius: 8px !important;
   }
 }
