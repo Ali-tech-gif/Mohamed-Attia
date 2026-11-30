@@ -1,5 +1,5 @@
 /* ===== الإعدادات ===== */
-const WA_NUMBER = "+1(555)139-7685";
+const WA_NUMBER = "01013640404";
 // بعد ما تعمل الشيت: File > Share > Publish to web > CSV، وحط اللينك هنا. سيبه فاضي لو لسه.
 const SHEET_CSV_URL = "";
 const PLACEHOLDER = "https://placehold.co/600x400?text=Mohamed+Attia";
